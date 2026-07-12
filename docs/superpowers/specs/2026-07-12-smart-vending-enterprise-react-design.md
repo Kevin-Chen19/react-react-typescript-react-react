@@ -45,18 +45,18 @@
 
 ## 4. 技术栈
 
-| 领域 | 技术 | 用途 |
-| --- | --- | --- |
-| 基础 | React 19、TypeScript、Vite | 应用与构建基础 |
-| 路由 | React Router | 嵌套路由、懒加载、权限路由和 URL 状态 |
-| 服务端状态 | TanStack Query | 请求缓存、失效、重试、取消和 mutation |
-| 客户端状态 | Zustand | 会话与少量跨页面界面状态 |
-| 表单 | React Hook Form、Zod | 表单管理和运行时校验 |
-| 样式 | Tailwind CSS、自建 UI 基础组件 | 设计令牌和一致交互 |
-| 模拟 API | MSW | REST API、延迟、错误和权限场景 |
-| 测试 | Vitest、Testing Library、Playwright | 单元、组件、集成与 E2E 测试 |
-| 质量 | ESLint、Prettier、Husky、lint-staged | 本地质量门禁 |
-| CI | GitHub Actions | 检查、测试和生产构建 |
+| 领域       | 技术                                 | 用途                                  |
+| ---------- | ------------------------------------ | ------------------------------------- |
+| 基础       | React 19、TypeScript、Vite           | 应用与构建基础                        |
+| 路由       | React Router                         | 嵌套路由、懒加载、权限路由和 URL 状态 |
+| 服务端状态 | TanStack Query                       | 请求缓存、失效、重试、取消和 mutation |
+| 客户端状态 | Zustand                              | 会话与少量跨页面界面状态              |
+| 表单       | React Hook Form、Zod                 | 表单管理和运行时校验                  |
+| 样式       | Tailwind CSS、自建 UI 基础组件       | 设计令牌和一致交互                    |
+| 模拟 API   | MSW                                  | REST API、延迟、错误和权限场景        |
+| 测试       | Vitest、Testing Library、Playwright  | 单元、组件、集成与 E2E 测试           |
+| 质量       | ESLint、Prettier、Husky、lint-staged | 本地质量门禁                          |
+| CI         | GitHub Actions                       | 检查、测试和生产构建                  |
 
 ## 5. 目录与依赖规则
 
@@ -123,12 +123,12 @@ src/
 
 使用教学用途的 RBAC 模型：
 
-| 角色 | 主要权限 |
-| --- | --- |
+| 角色       | 主要权限                     |
+| ---------- | ---------------------------- |
 | 超级管理员 | 所有模块、用户和角色权限管理 |
-| 运营经理 | 仪表盘、设备、商品和补货任务 |
-| 财务人员 | 仪表盘、销售记录和报表导出 |
-| 运维人员 | 设备详情、设备操作和维护任务 |
+| 运营经理   | 仪表盘、设备、商品和补货任务 |
+| 财务人员   | 仪表盘、销售记录和报表导出   |
+| 运维人员   | 设备详情、设备操作和维护任务 |
 
 权限检查分为：
 
